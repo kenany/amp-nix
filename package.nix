@@ -5,13 +5,13 @@
   makeBinaryWrapper,
   autoPatchelfHook,
 }: let
-  version = "0.0.1797652851-gf8f5ab";
+  version = "0.0.1797669077-g4c303e";
 
   nativeHashes = {
-    "darwin-arm64" = "1b0kz1jhqjigqyaskkz2rza8nk9f6rigb0sh5qh6gjqy8ybdc8l3";
-    "darwin-x64" = "1vjw22j6ja637pklz6bxhq6fsdwg9qkl97k9slhi0sk3052i2mw3";
-    "linux-x64" = "0msgnsnbi320821kri70ssajb07jxrqp4lrprid7pab6sx0bj188";
-    "linux-arm64" = "0zlz37m5d71gfp0syrgbj121grpm20zbw3d9bzzgp7zali9x600b";
+    "darwin-arm64" = "1fdvcl96pmyi8i3yi5a7qj6h358yjgn8f5mrxik4yq1hjxla8cc4";
+    "darwin-x64" = "1acfx3m3c48a7g16fw0ya485998xxvkzkil07dawjz0lrsrw0yrf";
+    "linux-x64" = "072bz7h3bgxfjva3myrgf0jjjcfhbkdk4am8wgps28dh269mqcbd";
+    "linux-arm64" = "0kav6gk7577mkb7n7rcjm902yrdi0zf468x01lc25cl4wcw92mqq";
   };
 
   # Nix system -> Amp platform
